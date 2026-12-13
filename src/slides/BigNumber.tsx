@@ -20,7 +20,7 @@ export function BigNumber({
         <p className="text-2xl font-bold">{lead}</p>
       </Reveal>
       <Reveal delay={0.6}>
-        <p className="text-[9rem] leading-none font-black tracking-tighter">
+        <p className="text-[5rem] leading-none font-black tracking-tighter">
           <CountUp to={value} delay={0.6} />
         </p>
         <p className="text-3xl font-black">{unit}</p>

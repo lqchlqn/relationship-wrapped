@@ -43,13 +43,25 @@ export function TogetherTimer({ since }: { since: string }) {
         </p>
         <p className="text-3xl font-black">days</p>
       </Reveal>
-      <Reveal delay={2.4}>
-        <p className="font-mono text-3xl font-bold tabular-nums">
-          + {pad(t.hours)}h {pad(t.minutes)}m {pad(t.seconds)}s
+      <Reveal delay={2.5}>
+        <p className="text-3xl font-bold">
+          and {t.hours} hours
         </p>
+      </Reveal>
+      <Reveal delay={3.5}>
+        <p className="text-3xl font-bold">
+          and {t.minutes} minutes
+        </p>
+      </Reveal>
+      <Reveal delay={4.5}>
+        <p className="text-3xl font-bold">
+          and {t.seconds} seconds
+        </p>
+      </Reveal>
+      <Reveal delay={5.5}>
         <p className="mt-1 text-sm opacity-70">and counting, live</p>
       </Reveal>
-      <Reveal delay={3.4}>
+      <Reveal delay={7}>
         <p className="text-lg opacity-85">
           That's {t.totalHours.toLocaleString()} hours since {startLabel}, around 11am.
         </p>

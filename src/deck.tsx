@@ -9,6 +9,8 @@ import { TopFive } from './slides/TopFive'
 import { TopSpot } from './slides/TopSpot'
 import { Versus } from './slides/Versus'
 
+const TEST_DURATION = 1000000
+
 // Regenerate with: node scripts/chat-stats.mjs <path to chat .txt>
 const totalMessages = chat.messages.me + chat.messages.her
 const dateLabel = (iso: string, opts: Intl.DateTimeFormatOptions = {}) =>
@@ -22,13 +24,13 @@ export const slides: Slide[] = [
   {
     id: 'intro',
     background: 'linear-gradient(160deg, #ff2e63 0%, #7a1fa2 100%)',
-    duration: 5000,
+    duration: TEST_DURATION,
     content: <IntroSlide name={data.herName} year={data.year} />,
   },
   {
     id: 'together',
     background: 'linear-gradient(160deg, #1e3cff 0%, #00c2a8 100%)',
-    duration: 9000,
+    duration: TEST_DURATION,
     content: <TogetherTimer since={data.officialSince} />,
   },
   {
@@ -58,7 +60,7 @@ export const slides: Slide[] = [
   {
     id: 'i-love-you',
     background: 'linear-gradient(160deg, #ff0a54 0%, #ff85a1 100%)',
-    duration: 8000,
+    duration: TEST_DURATION,
     content: (
       <BigNumber
         lead="We've said “I love you” over text"
@@ -79,13 +81,14 @@ export const slides: Slide[] = [
         lead="Times we called each other “darling”"
         left={{ label: 'Me', value: chat.phrases.darling.me }}
         right={{ label: data.herName, value: chat.phrases.darling.her }}
+        punchline="To be fair, I was never much of a 'darling' guy before I met you."
       />
     ),
   },
   {
     id: 'emojis',
     background: 'linear-gradient(160deg, #ffbe0b 0%, #fb5607 100%)',
-    duration: 8000,
+    duration: TEST_DURATION,
     content: (
       <TopFive
         title="Our top emojis"
@@ -127,7 +130,7 @@ export const slides: Slide[] = [
         lead="Our longest texting streak"
         value={chat.longestStreakDays}
         unit="days in a row"
-        punchline={`We've texted on ${chat.daysTexted} different days in total.`}
+        punchline={`Blame America, not me. We've texted on ${chat.daysTexted} different days in total.`}
       />
     ),
   },
@@ -151,17 +154,17 @@ export const slides: Slide[] = [
         lead="Times we've said “perchance”, despite it being banned"
         value={chat.phrases.perchance.me + chat.phrases.perchance.her}
         unit="times"
-        punchline={`${chat.phrases.perchance.me} of those were me. No regrets.`}
+        punchline={`${chat.phrases.perchance.me} of those were me. Not sorry.`}
       />
     ),
   },
   {
     id: 'top-spot',
     background: 'linear-gradient(160deg, #ff8a00 0%, #e52e71 100%)',
-    duration: 8000,
+    duration: TEST_DURATION,
     content: (
       <TopSpot
-        label="Your favourite dinner spot this year was…"
+        label="Our favourite dinner spot this year was…"
         name={data.topDinnerSpot.name}
         visits={data.topDinnerSpot.visits}
         photoUrl={data.topDinnerSpot.photo && photo(data.topDinnerSpot.photo)}
@@ -184,13 +187,13 @@ export const slides: Slide[] = [
   {
     id: 'top-five',
     background: 'linear-gradient(160deg, #111 0%, #3a0ca3 100%)',
-    duration: 8000,
+    duration: TEST_DURATION,
     content: <TopFive title="Our top restaurants" items={data.topRestaurants} />,
   },
   {
     id: 'finale',
     background: 'linear-gradient(160deg, #ff2e63 0%, #ff9a8b 100%)',
-    duration: 15000,
+    duration: TEST_DURATION,
     content: <Finale message={data.finale.message} signOff={data.finale.signOff} />,
   },
 ]

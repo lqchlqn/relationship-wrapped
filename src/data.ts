@@ -2,8 +2,8 @@
 // Numbers marked TODO are placeholders until the real data is in.
 
 export const data = {
-  herName: 'Annie',
-  yourName: 'Me', // TODO
+  herName: 'Annaliese',
+  yourName: 'Lachlan', // TODO
   year: 2026,
 
   // +11:00 is AEDT (Sydney/Melbourne in December). Use +10:00 for Brisbane.
@@ -14,23 +14,23 @@ export const data = {
     visits: 14, // TODO
     // Drop a file into public/photos/ and put its filename here, e.g. 'golden-lotus.jpg'
     photo: undefined as string | undefined,
-    tagline: 'Top 1% of Golden Lotus regulars, probably.',
+    tagline: 'Top 1% of Golden Lotus patrons, probably.',
   },
 
-  newPlacesTried: 23, // TODO
+  newPlacesTried: 15, // TODO
 
   topRestaurants: [
     // TODO: real top five
     { name: 'Golden Lotus', detail: '14 visits' },
-    { name: 'Place #2', detail: '9 visits' },
-    { name: 'Place #3', detail: '7 visits' },
-    { name: 'Place #4', detail: '5 visits' },
-    { name: 'Place #5', detail: '4 visits' },
+    { name: 'Sushi', detail: '7 visits' },
+    { name: 'McDonalds', detail: '5 visits' },
+    { name: 'Guzman y Gomez', detail: '5 visits' },
+    { name: 'Enzos', detail: '4 visits' },
   ],
 
   finale: {
     message:
-      'TODO: write something here. This is the last slide, so make it count. ❤️',
+      'TODO: write something here.',
     signOff: 'Love, Me',
   },
 }

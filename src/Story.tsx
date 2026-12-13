@@ -18,7 +18,7 @@ export type Slide = {
   content: ReactNode
 }
 
-const DEFAULT_DURATION = 7000
+const DEFAULT_DURATION = 20000
 const SWIPE_THRESHOLD_PX = 50
 // A press longer than this pauses instead of counting as a tap
 const HOLD_MS = 250
