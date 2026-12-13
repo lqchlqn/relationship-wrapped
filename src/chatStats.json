@@ -1,0 +1,223 @@
+{
+  "firstMessageAt": "2025-09-26T22:31:18.000Z",
+  "firstMessageFrom": "me",
+  "lastMessageAt": "2026-12-13T04:28:03.000Z",
+  "messages": {
+    "me": 5973,
+    "her": 4818
+  },
+  "words": {
+    "me": 49529,
+    "her": 46180
+  },
+  "attachments": {
+    "me": 313,
+    "her": 394
+  },
+  "heartsGiven": {
+    "me": 571,
+    "her": 1124
+  },
+  "tapbacksGiven": {
+    "me": 625,
+    "her": 1606
+  },
+  "phrases": {
+    "iLoveYou": {
+      "me": 129,
+      "her": 128
+    },
+    "goodMorning": {
+      "me": 153,
+      "her": 220
+    },
+    "goodnight": {
+      "me": 61,
+      "her": 73
+    },
+    "darling": {
+      "me": 288,
+      "her": 419
+    },
+    "babe": {
+      "me": 26,
+      "her": 28
+    },
+    "myLove": {
+      "me": 87,
+      "her": 95
+    },
+    "sorry": {
+      "me": 162,
+      "her": 201
+    },
+    "haha": {
+      "me": 105,
+      "her": 182
+    },
+    "perchance": {
+      "me": 7,
+      "her": 6
+    }
+  },
+  "firstILoveYou": {
+    "at": "2025-12-31T09:51:48.000Z",
+    "from": "me"
+  },
+  "topEmojis": [
+    {
+      "value": "❤",
+      "count": 924
+    },
+    {
+      "value": "💕",
+      "count": 407
+    },
+    {
+      "value": "💀",
+      "count": 37
+    },
+    {
+      "value": "🙂‍↕",
+      "count": 29
+    },
+    {
+      "value": "👀",
+      "count": 25
+    }
+  ],
+  "topEmojisBy": {
+    "me": [
+      {
+        "value": "❤",
+        "count": 394
+      },
+      {
+        "value": "💕",
+        "count": 205
+      },
+      {
+        "value": "💀",
+        "count": 30
+      }
+    ],
+    "her": [
+      {
+        "value": "❤",
+        "count": 530
+      },
+      {
+        "value": "💕",
+        "count": 202
+      },
+      {
+        "value": "🙂‍↕",
+        "count": 29
+      }
+    ]
+  },
+  "busiestDay": {
+    "date": "2026-01-02",
+    "messages": 205
+  },
+  "busiestHour": 22,
+  "lateNightMessages": 758,
+  "daysTexted": 417,
+  "longestStreakDays": 183,
+  "medianReplyMinutes": {
+    "me": 6.5,
+    "her": 1.4
+  },
+  "byMonth": [
+    {
+      "month": "2025-09",
+      "count": 23
+    },
+    {
+      "month": "2025-10",
+      "count": 196
+    },
+    {
+      "month": "2025-11",
+      "count": 779
+    },
+    {
+      "month": "2025-12",
+      "count": 1207
+    },
+    {
+      "month": "2026-01",
+      "count": 1350
+    },
+    {
+      "month": "2026-02",
+      "count": 958
+    },
+    {
+      "month": "2026-03",
+      "count": 773
+    },
+    {
+      "month": "2026-04",
+      "count": 895
+    },
+    {
+      "month": "2026-05",
+      "count": 608
+    },
+    {
+      "month": "2026-06",
+      "count": 759
+    },
+    {
+      "month": "2026-07",
+      "count": 674
+    },
+    {
+      "month": "2026-08",
+      "count": 630
+    },
+    {
+      "month": "2026-09",
+      "count": 638
+    },
+    {
+      "month": "2026-10",
+      "count": 622
+    },
+    {
+      "month": "2026-11",
+      "count": 501
+    },
+    {
+      "month": "2026-12",
+      "count": 178
+    }
+  ],
+  "byHour": [
+    469,
+    223,
+    56,
+    10,
+    0,
+    14,
+    34,
+    60,
+    160,
+    327,
+    364,
+    822,
+    539,
+    483,
+    491,
+    559,
+    811,
+    689,
+    741,
+    714,
+    638,
+    720,
+    1224,
+    643
+  ]
+}
