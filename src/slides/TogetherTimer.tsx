@@ -14,8 +14,6 @@ function elapsed(since: Date, now: Date) {
   }
 }
 
-const pad = (n: number) => n.toString().padStart(2, '0')
-
 export function TogetherTimer({ since }: { since: string }) {
   const start = new Date(since)
   const [now, setNow] = useState(() => new Date())
