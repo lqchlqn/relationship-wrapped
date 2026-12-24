@@ -13,8 +13,6 @@ import { TopShow } from './slides/TopShow'
 import { TopSpot } from './slides/TopSpot'
 import { Versus } from './slides/Versus'
 
-const TEST_DURATION = 1000000
-
 // Regenerate with: node scripts/chat-stats.mjs <path to chat .txt>
 const totalMessages = chat.messages.me + chat.messages.her
 const dateLabel = (iso: string, opts: Intl.DateTimeFormatOptions = {}) =>
@@ -22,6 +20,9 @@ const dateLabel = (iso: string, opts: Intl.DateTimeFormatOptions = {}) =>
 const hourLabel = (h: number) => `${h % 12 || 12}${h < 12 ? 'am' : 'pm'}`
 const ily = chat.phrases.iLoveYou
 const firstIly = chat.firstILoveYou
+const ilyGap = Math.abs(ily.me - ily.her)
+const ilyScore =
+  ilyGap === 0 ? "It's a tie." : `${ily.me > ily.her ? "I'm" : "You're"} winning by ${ilyGap}.`
 
 // Every image in src/assets/funny/ is picked up automatically
 const funnyImages = Object.values(
@@ -37,13 +38,13 @@ export const slides: Slide[] = [
   {
     id: 'intro',
     background: 'linear-gradient(160deg, #ff2e63 0%, #7a1fa2 100%)',
-    duration: TEST_DURATION,
+    duration: 8000,
     content: <IntroSlide name={data.herName} year={data.year} />,
   },
   {
     id: 'together',
     background: 'linear-gradient(160deg, #1e3cff 0%, #00c2a8 100%)',
-    duration: TEST_DURATION,
+    duration: 8000,
     content: <TogetherTimer since={data.officialSince} />,
   },
   {
@@ -88,7 +89,7 @@ export const slides: Slide[] = [
   {
     id: 'i-love-you',
     background: 'linear-gradient(160deg, #ff0a54 0%, #ff85a1 100%)',
-    duration: TEST_DURATION,
+    duration: 8000,
     content: (
       <BigNumber
         lead="We've said “I love you” over text"
@@ -96,7 +97,7 @@ export const slides: Slide[] = [
         unit="times"
         punchline={
           `The first time was ${dateLabel(firstIly.at, { hour: 'numeric', minute: '2-digit' })}. ` +
-          `${ily.me} from me, ${ily.her} from you. I'm winning by ${Math.abs(ily.me - ily.her)}.`
+          `${ily.me} from me, ${ily.her} from you. ${ilyScore}`
         }
       />
     ),
@@ -116,7 +117,7 @@ export const slides: Slide[] = [
   {
     id: 'emojis',
     background: 'linear-gradient(160deg, #ffbe0b 0%, #fb5607 100%)',
-    duration: TEST_DURATION,
+    duration: 8000,
     content: (
       <TopFive
         title="Our top emojis"
@@ -188,7 +189,7 @@ export const slides: Slide[] = [
   {
     id: 'top-spot',
     background: 'linear-gradient(160deg, #ff8a00 0%, #e52e71 100%)',
-    duration: TEST_DURATION,
+    duration: 8000,
     content: (
       <TopSpot
         label="Our favourite dinner spot this year was…"
@@ -213,19 +214,19 @@ export const slides: Slide[] = [
   {
     id: 'top-five',
     background: 'linear-gradient(160deg, #111 0%, #3a0ca3 100%)',
-    duration: TEST_DURATION,
+    duration: 8000,
     content: <TopFive title="Our top restaurants" items={data.topRestaurants} />,
   },
   {
     id: 'top-show',
     background: 'linear-gradient(160deg, #0b3954 0%, #087e8b 100%)',
-    duration: TEST_DURATION,
+    duration: 8000,
     content: <TopShow lead="The show we watched the most was…" {...data.topShow} />,
   },
   {
     id: 'relationship-type',
     background: 'linear-gradient(160deg, #10002b 0%, #7b2cbf 60%, #ff6d9e 100%)',
-    duration: TEST_DURATION,
+    duration: 10000,
     content: (
       <RelationshipType
         lead="I ran the numbers. Our relationship type is…"
@@ -255,7 +256,7 @@ export const slides: Slide[] = [
   {
     id: 'christmas-letter',
     background: 'linear-gradient(180deg, #0b1d3a 0%, #14453d 100%)',
-    duration: TEST_DURATION,
+    duration: 15000,
     content: <ChristmasLetter name={data.herName} year={data.year} {...data.christmasCard} />,
   },
 ]

@@ -1,59 +1,59 @@
 {
   "firstMessageAt": "2025-09-26T22:31:18.000Z",
   "firstMessageFrom": "me",
-  "lastMessageAt": "2026-12-13T04:28:03.000Z",
+  "lastMessageAt": "2026-12-24T12:44:31.000Z",
   "messages": {
-    "me": 5973,
-    "her": 4818
+    "me": 6020,
+    "her": 4881
   },
   "words": {
-    "me": 49529,
-    "her": 46180
+    "me": 49819,
+    "her": 46799
   },
   "attachments": {
-    "me": 313,
-    "her": 394
+    "me": 314,
+    "her": 401
   },
   "heartsGiven": {
-    "me": 571,
-    "her": 1124
+    "me": 579,
+    "her": 1133
   },
   "tapbacksGiven": {
-    "me": 625,
-    "her": 1606
+    "me": 633,
+    "her": 1618
   },
   "phrases": {
     "iLoveYou": {
-      "me": 129,
-      "her": 128
+      "me": 131,
+      "her": 132
     },
     "goodMorning": {
-      "me": 153,
-      "her": 220
+      "me": 155,
+      "her": 222
     },
     "goodnight": {
       "me": 61,
-      "her": 73
+      "her": 75
     },
     "darling": {
-      "me": 288,
-      "her": 419
+      "me": 290,
+      "her": 426
     },
     "babe": {
       "me": 26,
       "her": 28
     },
     "myLove": {
-      "me": 87,
-      "her": 95
+      "me": 89,
+      "her": 97
     },
     "sorry": {
-      "me": 162,
-      "her": 201
+      "me": 163,
+      "her": 206
     },
     "haha": {
-      "me": 105,
-      "her": 182
+      "me": 108,
+      "her": 185
     },
     "perchance": {
       "me": 7,
@@ -67,7 +67,7 @@
   "topEmojis": [
     {
       "value": "❤️",
-      "count": 924
+      "count": 937
     },
     {
       "value": "💕",
@@ -78,7 +78,7 @@
       "count": 37
     },
     {
-      "value": "🙂‍↕",
+      "value": "🙂‍↕️",
       "count": 29
     },
     {
@@ -89,8 +89,8 @@
   "topEmojisBy": {
     "me": [
       {
-        "value": "❤",
-        "count": 394
+        "value": "❤️",
+        "count": 398
       },
       {
         "value": "💕",
@@ -103,15 +103,15 @@
     ],
     "her": [
       {
-        "value": "❤",
-        "count": 530
+        "value": "❤️",
+        "count": 539
       },
       {
         "value": "💕",
         "count": 202
       },
       {
-        "value": "🙂‍↕",
+        "value": "🙂‍↕️",
         "count": 29
       }
     ]
@@ -121,11 +121,11 @@
     "messages": 205
   },
   "busiestHour": 22,
-  "lateNightMessages": 758,
-  "daysTexted": 417,
+  "lateNightMessages": 762,
+  "daysTexted": 428,
   "longestStreakDays": 183,
   "medianReplyMinutes": {
-    "me": 6.5,
+    "me": 7,
     "her": 1.4
   },
   "byMonth": [
@@ -191,33 +191,33 @@
     },
     {
       "month": "2026-12",
-      "count": 178
+      "count": 288
     }
   ],
   "byHour": [
     469,
-    223,
+    227,
     56,
     10,
     0,
     14,
     34,
     60,
-    160,
-    327,
-    364,
-    822,
-    539,
-    483,
-    491,
-    559,
-    811,
-    689,
-    741,
-    714,
-    638,
+    167,
+    330,
+    369,
+    824,
+    545,
+    485,
+    493,
+    579,
+    815,
+    694,
+    751,
+    730,
+    641,
     720,
-    1224,
-    643
+    1231,
+    657
   ]
 }

@@ -131,6 +131,7 @@ function stats(messages) {
   }
 
   const emojis = {}
+  const display = {}
   const emojisBy = { me: {}, her: {} }
   const perDay = {}
   const perMonth = {}
@@ -153,7 +154,9 @@ function stats(messages) {
 
     for (const { segment } of segmenter.segment(text)) {
       if (!isEmoji(segment)) continue
-      const e = segment.replace(/️/g, '') // treat ❤ and ❤️ as the same emoji
+      const e = segment.replace(/\uFE0F/g, '') // count both forms of ❤️ as the same emoji
+      // Show the form with the selector, or some emojis render as plain text
+      if (segment !== e || !display[e]) display[e] = segment
       inc(emojis, e)
       inc(emojisBy[w], e)
     }
@@ -178,8 +181,10 @@ function stats(messages) {
     }
   })
 
-  out.topEmojis = top(emojis, 5)
-  out.topEmojisBy = { me: top(emojisBy.me, 3), her: top(emojisBy.her, 3) }
+  const topEmojis = (counts, n) =>
+    top(counts, n).map((t) => ({ ...t, value: display[t.value] }))
+  out.topEmojis = topEmojis(emojis, 5)
+  out.topEmojisBy = { me: topEmojis(emojisBy.me, 3), her: topEmojis(emojisBy.her, 3) }
 
   const [busiestDay, busiestCount] = Object.entries(perDay).sort((a, b) => b[1] - a[1])[0]
   out.busiestDay = { date: busiestDay, messages: busiestCount }
