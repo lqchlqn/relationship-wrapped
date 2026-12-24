@@ -18,6 +18,16 @@ node scripts/chat-stats.mjs ~/imessage_export/<chat>.txt
 
 It only writes totals (counts, dates, emojis), never message text. Keep the raw export out of this repo. To count your own pet names or inside jokes, add them to `PHRASES` at the top of the script.
 
+## Random image slide
+
+Shows every image in `src/assets/funny/`; the slide is hidden while that folder is empty. Make web-ready copies of the chat's images, then drag your picks across:
+
+```sh
+node scripts/prep-images.mjs ~/imessage_export/attachments/10 ~/imessage_export/web_ready
+```
+
+Use these copies, not the originals: iPhone photos contain GPS coordinates, and the script removes them.
+
 ## Running locally
 
 ```sh
