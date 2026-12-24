@@ -44,7 +44,7 @@ export const slides: Slide[] = [
   {
     id: 'together',
     background: 'linear-gradient(160deg, #1e3cff 0%, #00c2a8 100%)',
-    duration: 8000,
+    duration: 16000,
     content: <TogetherTimer since={data.officialSince} />,
   },
   {
