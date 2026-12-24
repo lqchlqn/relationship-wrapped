@@ -22,7 +22,7 @@ const ily = chat.phrases.iLoveYou
 const firstIly = chat.firstILoveYou
 const ilyGap = Math.abs(ily.me - ily.her)
 const ilyScore =
-  ilyGap === 0 ? "It's a tie." : `${ily.me > ily.her ? "I'm" : "You're"} winning by ${ilyGap}.`
+  ilyGap === 0 ? "Yeah, it actually became tied when I messaged last night" : `${ily.me > ily.her ? "I'm" : "You're"} winning by ${ilyGap}.`
 
 // Every image in src/assets/funny/ is picked up automatically
 const funnyImages = Object.values(
